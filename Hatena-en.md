@@ -30,6 +30,8 @@ Create `site.local.json` next to `package.json`. Replace the example address wit
 
 ## 2. Prepare one post
 
+> **Before saving in the original editor**, expand **Other suggestions**. “0 readings to check” counts only flagged items. Unseen suggestions may already be selected. Check each choice before pressing **Save corrections**.
+
 In the project folder run `npm start`. Open the printed local URL and choose **English**. Keep the terminal open.
 
 - Paste the public URL of one post. Choose **Load article**, check the text and choose **I can share this article** only if you may share it.
