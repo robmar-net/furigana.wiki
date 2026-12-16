@@ -2,7 +2,7 @@
 
 # ほかのブログやサイトで使う
 
-まず、記事の HTML を入力できる画面か、HTML ブロックを一つ用意します。独自ドメインでも、本文をコピーして [furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.0/furigana.html) に貼り付ければ作業できます。
+まず、記事の HTML を入力できる画面か、HTML ブロックを一つ用意します。独自ドメインでも、本文をコピーして [furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.1/furigana.html) に貼り付ければ作業できます。
 
 ## 一段落で試す
 

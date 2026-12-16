@@ -1,6 +1,12 @@
 # ふりがな · Furigana
 
-**[ふりがなをダウンロード · Download furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.0/furigana.html)**　v0.1.0 · 89 MB · [配布情報と SHA-256 · Release notes](https://github.com/robmar-net/furigana/releases/tag/v0.1.0)
+**[ふりがなをダウンロード · Download furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.1/furigana.html)**　v0.1.1 · 89 MB · [配布情報と SHA-256 · Release notes](https://github.com/robmar-net/furigana/releases/tag/v0.1.1)
+
+![澪（みお）は駅（えき）へ。Handwritten reading on 澪 and generated reading on 駅.](https://raw.githubusercontent.com/wiki/robmar-net/furigana/images/local-reader.png)
+
+読者に見える例です。手書きの「みお」を残して「駅」に「えき」を付けました。
+
+The published paragraph keeps the author’s みお on 澪 and adds えき to 駅.
 
 ## 日本語
 
@@ -12,17 +18,19 @@
 2. [はてなブログに貼り付ける・後から直す・外す](https://github.com/robmar-net/furigana/wiki/Hatena-local-ja)
 3. [必要なときだけ AI に相談する](https://github.com/robmar-net/furigana/wiki/AI-Review-ja)
 4. [ほかのブログやサイトで使う](https://github.com/robmar-net/furigana/wiki/Other-Websites-ja)
+5. [よくある質問](https://github.com/robmar-net/furigana/wiki/FAQ-ja)
 
 ## English
 
 The same place name, 日本橋, is read *Nihonbashi* in Tokyo and *Nipponbashi* in Osaka. You can change one reading without changing the other.
 
-Open **[furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.0/furigana.html)** in a desktop browser and select **English**. Paste your source, check the readings and copy the result back to your editor. Both dictionaries work offline. No installation or hosting is required.
+Open **[furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.1/furigana.html)** in a desktop browser and select **English**. Paste your source, check the readings and copy the result back to your editor. Both dictionaries work offline. No installation or hosting is required.
 
 1. **[Try the two place names with screenshots](https://github.com/robmar-net/furigana/wiki/Quick-Start-en)**
 2. [Add, correct or remove readings on Hatena Blog](https://github.com/robmar-net/furigana/wiki/Hatena-local-en)
 3. [Ask an AI chat for a second opinion if needed](https://github.com/robmar-net/furigana/wiki/AI-Review-en)
 4. [Use another blog or website](https://github.com/robmar-net/furigana/wiki/Other-Websites-en)
+5. [Frequently asked questions](https://github.com/robmar-net/furigana/wiki/FAQ-en)
 
 ---
 

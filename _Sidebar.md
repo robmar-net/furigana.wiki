@@ -1,6 +1,6 @@
 **[ふりがな · Home](https://github.com/robmar-net/furigana/wiki)**
 
-[ダウンロード · Download](https://github.com/robmar-net/furigana/releases/download/v0.1.0/furigana.html) · [v0.1.0](https://github.com/robmar-net/furigana/releases/tag/v0.1.0)
+[ダウンロード · Download](https://github.com/robmar-net/furigana/releases/download/v0.1.1/furigana.html) · [v0.1.1](https://github.com/robmar-net/furigana/releases/tag/v0.1.1)
 
 **日本語**
 
@@ -8,6 +8,7 @@
 - [はてなブログ](https://github.com/robmar-net/furigana/wiki/Hatena-local-ja)
 - [AI に相談する](https://github.com/robmar-net/furigana/wiki/AI-Review-ja)
 - [ほかのサイト](https://github.com/robmar-net/furigana/wiki/Other-Websites-ja)
+- [よくある質問](https://github.com/robmar-net/furigana/wiki/FAQ-ja)
 
 **English**
 
@@ -15,6 +16,7 @@
 - [Hatena Blog](https://github.com/robmar-net/furigana/wiki/Hatena-local-en)
 - [Optional AI review](https://github.com/robmar-net/furigana/wiki/AI-Review-en)
 - [Other websites](https://github.com/robmar-net/furigana/wiki/Other-Websites-en)
+- [Frequently asked questions](https://github.com/robmar-net/furigana/wiki/FAQ-en)
 
 [謝辞 · Credits](https://github.com/robmar-net/furigana/wiki/Credits)
 

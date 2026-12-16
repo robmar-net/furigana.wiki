@@ -2,7 +2,7 @@
 
 # Give 日本橋 two different readings
 
-[Download furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.0/furigana.html) (about 89 MB). If you start on the [release page](https://github.com/robmar-net/furigana/releases/tag/v0.1.0), choose **furigana.html** under **Assets**. This is the only file you need. Open it in your desktop browser and select **English**. You can finish this example offline and skip AI entirely.
+[Download furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.1/furigana.html) (about 89 MB). If you start on the [release page](https://github.com/robmar-net/furigana/releases/tag/v0.1.1), choose **furigana.html** under **Assets**. This is the only file you need. Open it in your desktop browser and select **English**. You can finish this example offline and skip AI entirely.
 
 ## 1. Paste a sample
 

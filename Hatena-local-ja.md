@@ -2,7 +2,7 @@
 
 # はてなブログの本文にふりがなを付ける
 
-[furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.0/furigana.html) を開き、まずテスト用の下書きで一段落だけ試します。通常のルビを表示するだけなら、ブログのデザインを変更する必要はありません。
+[furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.1/furigana.html) を開き、まずテスト用の下書きで一段落だけ試します。通常のルビを表示するだけなら、ブログのデザインを変更する必要はありません。
 
 ## 1. 本文をコピーする
 

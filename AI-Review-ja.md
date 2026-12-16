@@ -6,7 +6,7 @@
 
 ## 1. 依頼する内容を確認する
 
-[エディター](https://github.com/robmar-net/furigana/releases/download/v0.1.0/furigana.html)で言語を選んで「依頼を準備」を押し、「送信する内容を確認」を開きます。ファイルには読みの候補と前後の文章も入ります。共有してよい原稿か、送信先の利用条件に問題がないかを確認してください。送信した内容をチャット側が保管することがあります。
+[エディター](https://github.com/robmar-net/furigana/releases/download/v0.1.1/furigana.html)で言語を選んで「依頼を準備」を押し、「送信する内容を確認」を開きます。ファイルには読みの候補と前後の文章も入ります。共有してよい原稿か、送信先の利用条件に問題がないかを確認してください。送信した内容をチャット側が保管することがあります。
 
 ![依頼文と依頼 TXT を取り出すボタン、共有内容の確認欄、回答を戻す欄](https://raw.githubusercontent.com/wiki/robmar-net/furigana/images/local-ai-ja.png)
 

@@ -2,7 +2,7 @@
 
 # はじめに　同じ「日本橋」に二通りの読みを付ける
 
-[furigana.html をダウンロード](https://github.com/robmar-net/furigana/releases/download/v0.1.0/furigana.html)（約 89 MB）して、パソコンのブラウザーで開きます。[配布ページ](https://github.com/robmar-net/furigana/releases/tag/v0.1.0)から選ぶ場合は **Assets** の **furigana.html** 一つで十分です。ここからはオフラインで試せます。AI の操作は省きます。
+[furigana.html をダウンロード](https://github.com/robmar-net/furigana/releases/download/v0.1.1/furigana.html)（約 89 MB）して、パソコンのブラウザーで開きます。[配布ページ](https://github.com/robmar-net/furigana/releases/tag/v0.1.1)から選ぶ場合は **Assets** の **furigana.html** 一つで十分です。ここからはオフラインで試せます。AI の操作は省きます。
 
 ## 1. 例文を貼り付ける
 

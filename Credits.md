@@ -1,4 +1,4 @@
-[ホーム · Home](https://github.com/robmar-net/furigana/wiki) · [v0.1.0](https://github.com/robmar-net/furigana/releases/tag/v0.1.0)
+[ホーム · Home](https://github.com/robmar-net/furigana/wiki) · [v0.1.1](https://github.com/robmar-net/furigana/releases/tag/v0.1.1)
 
 # 使用したツールと辞書 · Credits
 
