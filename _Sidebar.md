@@ -1,6 +1,6 @@
 **[ふりがな · Home](https://github.com/robmar-net/furigana/wiki)**
 
-[ダウンロード · Download](https://github.com/robmar-net/furigana/releases/download/v0.2.0/furigana.html) · [v0.2.0](https://github.com/robmar-net/furigana/releases/tag/v0.2.0)
+**[オンラインで試す · Open online](https://robmar-net.github.io/furigana/)** · **[ダウンロード · Download furigana.html](https://github.com/robmar-net/furigana/releases/latest/download/furigana.html)** · [SHA256SUMS](https://github.com/robmar-net/furigana/releases/latest/download/SHA256SUMS) · [配布情報 · Release notes](https://github.com/robmar-net/furigana/releases/latest)
 
 **日本語**
 

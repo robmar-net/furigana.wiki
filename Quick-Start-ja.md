@@ -2,7 +2,13 @@
 
 # はじめに　同じ「日本橋」に二通りの読みを付ける
 
-[furigana.html をダウンロード](https://github.com/robmar-net/furigana/releases/download/v0.2.0/furigana.html)（約 89 MB）して、パソコンのブラウザーで開きます。[配布ページ](https://github.com/robmar-net/furigana/releases/tag/v0.2.0)から選ぶ場合は **Assets** の **furigana.html** 一つで十分です。ここからはオフラインで試せます。AI の操作は省きます。
+**[オンラインで試す](https://robmar-net.github.io/furigana/)** · **[furigana.html をダウンロード](https://github.com/robmar-net/furigana/releases/latest/download/furigana.html)** (約 89 MB) · [SHA256SUMS](https://github.com/robmar-net/furigana/releases/latest/download/SHA256SUMS)
+
+**未公開の原稿や機密情報を扱うときは、ダウンロードしたファイルの SHA-256 を確認してから開いてください。** 公開済みの文章や例文なら、オンラインで試せます。どちらも本文はブラウザー内で処理します。GitHub に伝わるのはページへのアクセスだけで、貼り付けた本文は送られません。オンライン版は次に開くまでに予告なく変わることがあります。オフラインで開けるのは保存したファイルだけです。
+
+[SHA-256 の確認方法](https://github.com/robmar-net/furigana/wiki/FAQ-ja#sha-256)
+
+以下の例では AI を使いません。
 
 ## 1. 例文を貼り付ける
 

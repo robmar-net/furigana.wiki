@@ -2,7 +2,13 @@
 
 # Add furigana to a Hatena Blog post
 
-Open [furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.2.0/furigana.html) and choose **English**. Try one paragraph in a disposable draft first. Ordinary ruby displays without any design changes.
+**[Open online](https://robmar-net.github.io/furigana/)** · **[Download furigana.html](https://github.com/robmar-net/furigana/releases/latest/download/furigana.html)** (about 89 MB) · [SHA256SUMS](https://github.com/robmar-net/furigana/releases/latest/download/SHA256SUMS)
+
+**For non-public or confidential text, use the downloaded file and verify its SHA-256 before opening it.** For public text or a sample, you can open the online version. Both process the text in your browser. GitHub sees your visit but receives no pasted text. The online version can change between visits without notice. Only the downloaded file can be opened offline.
+
+[How to verify SHA-256](https://github.com/robmar-net/furigana/wiki/FAQ-en#sha-256)
+
+Choose **English**. Try one paragraph in a disposable draft first. Ordinary ruby displays without any design changes.
 
 ## 1. Copy your source
 
@@ -27,6 +33,8 @@ Choose **Copy HTML** and replace only the range you copied in step 1. The tool p
 **Preview in Hatena, save the draft and reopen it.** Check where the readings appear, along with handwritten ruby, links, images, embeds and line breaks. Look for `ruby`, `rt` and `class="furigana-auto"` in the saved source. If anything unexpected changed, restore that passage from your backup before publishing.
 
 ### Starting from a public post
+
+In the first Pages test (v0.2.1, 16 December 2026), **Public URL** offered 20 plain paragraphs from [this public Hatena post](https://robmar.hatenablog.com/entry/2026/12/04/124330). The blog allowed the cross-origin request. If another blog blocks it or you need the full post, paste the original editing source.
 
 For a supported Hatena entry, choose **Public URL**, enter the address and choose **Get paragraphs**. This contacts the public blog without signing in. Select one plain paragraph and choose **Use passage**. You can also select a paragraph from a saved public page.
 

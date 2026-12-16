@@ -2,7 +2,13 @@
 
 # Give 日本橋 two different readings
 
-[Download furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.2.0/furigana.html) (about 89 MB). If you start on the [release page](https://github.com/robmar-net/furigana/releases/tag/v0.2.0), choose **furigana.html** under **Assets**. This is the only file you need. Open it in your desktop browser and select **English**. You can finish this example offline and skip AI entirely.
+**[Open online](https://robmar-net.github.io/furigana/)** · **[Download furigana.html](https://github.com/robmar-net/furigana/releases/latest/download/furigana.html)** (about 89 MB) · [SHA256SUMS](https://github.com/robmar-net/furigana/releases/latest/download/SHA256SUMS)
+
+**For non-public or confidential text, use the downloaded file and verify its SHA-256 before opening it.** For public text or a sample, you can open the online version. Both process the text in your browser. GitHub sees your visit but receives no pasted text. The online version can change between visits without notice. Only the downloaded file can be opened offline.
+
+[How to verify SHA-256](https://github.com/robmar-net/furigana/wiki/FAQ-en#sha-256)
+
+Choose **English**. This example needs no AI.
 
 ## 1. Paste a sample
 
