@@ -1,4 +1,4 @@
-[ホーム](https://github.com/robmar-net/furigana/wiki) · [English](https://github.com/robmar-net/furigana/wiki/FAQ-en) · [furigana.html をダウンロード](https://github.com/robmar-net/furigana/releases/download/v0.1.1/furigana.html)
+[ホーム](https://github.com/robmar-net/furigana/wiki) · [English](https://github.com/robmar-net/furigana/wiki/FAQ-en) · [furigana.html をダウンロード](https://github.com/robmar-net/furigana/releases/download/v0.2.0/furigana.html)
 
 # よくある質問
 

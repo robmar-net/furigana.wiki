@@ -2,7 +2,7 @@
 
 # Add furigana to a Hatena Blog post
 
-Open [furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.1/furigana.html) and choose **English**. Try one paragraph in a disposable draft first. Ordinary ruby displays without any design changes.
+Open [furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.2.0/furigana.html) and choose **English**. Try one paragraph in a disposable draft first. Ordinary ruby displays without any design changes.
 
 ## 1. Copy your source
 

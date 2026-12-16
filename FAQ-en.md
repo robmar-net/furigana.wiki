@@ -1,4 +1,4 @@
-[Home](https://github.com/robmar-net/furigana/wiki) · [日本語](https://github.com/robmar-net/furigana/wiki/FAQ-ja) · [Download furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.1/furigana.html)
+[Home](https://github.com/robmar-net/furigana/wiki) · [日本語](https://github.com/robmar-net/furigana/wiki/FAQ-ja) · [Download furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.2.0/furigana.html)
 
 # Frequently asked questions
 

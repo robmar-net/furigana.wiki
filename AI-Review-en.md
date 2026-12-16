@@ -6,7 +6,7 @@ This step is optional. Use it on **Check the readings** before exporting your po
 
 ## 1. Look at what you would share
 
-Select your language in [the editor](https://github.com/robmar-net/furigana/releases/download/v0.1.1/furigana.html), choose **Prepare request** and expand **Review what you will share**. The file includes surrounding text as well as candidate readings. Check that you can share it under the chat provider’s terms. The provider may retain the material you send.
+Select your language in [the editor](https://github.com/robmar-net/furigana/releases/download/v0.2.0/furigana.html), choose **Prepare request** and expand **Review what you will share**. The file includes surrounding text as well as candidate readings. Check that you can share it under the chat provider’s terms. The provider may retain the material you send.
 
 ![Request prompt and download controls above the expandable sharing preview and the reply field](https://raw.githubusercontent.com/wiki/robmar-net/furigana/images/local-ai-en.png)
 

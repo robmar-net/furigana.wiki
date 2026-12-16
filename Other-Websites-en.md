@@ -2,7 +2,7 @@
 
 # Use another blog or website
 
-Find the site’s HTML source editor or an HTML block. Copying source into [furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.1/furigana.html) also works for a custom domain.
+Find the site’s HTML source editor or an HTML block. Copying source into [furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.2.0/furigana.html) also works for a custom domain.
 
 ## Try one paragraph
 
