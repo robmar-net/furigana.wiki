@@ -39,6 +39,8 @@
 
 ![二通りの読みを含む記事本文の HTML と「結果を TXT で保存」「HTML をコピー」](https://raw.githubusercontent.com/wiki/robmar-net/furigana/images/local-result-ja.png)
 
-**タブを閉じる前に** 原文と結果を保存してください。作業内容はタブを閉じると消えます。「元の本文を見る」からは `original.txt` を、「結果を TXT で保存」からはルビ付きの `furigana.txt` を保存できます。UTF-8 の原稿を「ファイルを開く」で読み込んだ場合、元の改行コードを保つには本文欄を編集せず、確認画面で読みだけを直して結果を TXT で保存します。
+**途中で休むときは**、読みの確認画面で「確認ファイルを保存」を押します。同じ版の「確認ファイルを開く」で `furigana-private-review.json` を選ぶと再開できます。原稿全体が暗号化されずに入っています。手元で保管し、AI に渡すのは任意の依頼用 TXT だけにしてください。
+
+「元の本文を見る」からは `original.txt` を、「結果を TXT で保存」からはルビ付きの `furigana.txt` を保存できます。UTF-8 の原稿を「ファイルを開く」で読み込んだ場合、元の改行コードを保つには本文欄を編集せず、確認画面で読みだけを直して結果を TXT で保存します。
 
 次は [はてなブログの下書きで試す](https://github.com/robmar-net/furigana/wiki/Hatena-local-ja) · [ほかのサイトで使う](https://github.com/robmar-net/furigana/wiki/Other-Websites-ja) · [AI に相談する場合](https://github.com/robmar-net/furigana/wiki/AI-Review-ja)

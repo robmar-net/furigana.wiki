@@ -39,6 +39,8 @@ When no decisions remain, choose **View result**. Look for `<rt>にほんばし<
 
 ![Article HTML with the two distinct readings, Download result as TXT and Copy HTML](https://raw.githubusercontent.com/wiki/robmar-net/furigana/images/local-result-en.png)
 
-**Save your work before closing the tab.** The session ends when the tab closes. **View original** lets you save `original.txt`. **Download result as TXT** saves your annotated source as `furigana.txt`. To preserve line endings from a UTF-8 file, use **Open file**, leave the source field untouched, edit readings on the review screen and download the result as TXT.
+**Taking a break?** On the review screen choose **Save review file**. Reopen `furigana-private-review.json` with **Open review file** in the same editor version. It contains the full, unencrypted source. Keep it private. Only the optional request TXT is intended for a chat.
+
+**View original** lets you save `original.txt`. **Download result as TXT** saves your annotated source as `furigana.txt`. To preserve line endings from a UTF-8 file, use **Open file**, leave the source field untouched, edit readings on the review screen and download the result as TXT.
 
 Next, [try a Hatena draft](https://github.com/robmar-net/furigana/wiki/Hatena-local-en), [use another website](https://github.com/robmar-net/furigana/wiki/Other-Websites-en) or [ask an AI chat for a second opinion](https://github.com/robmar-net/furigana/wiki/AI-Review-en).

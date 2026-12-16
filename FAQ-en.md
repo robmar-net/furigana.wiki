@@ -26,7 +26,20 @@ For 三田 station choose みた in Tokyo or さんだ in Hyogo. The editor offe
 
 ## How much review should I expect?
 
-In 18 short synthetic passages we labeled 31 readings before testing. Both versions initially got 27 right and flagged all four errors. With fewer prompts about long vowels in some Sino-Japanese words and more place checks, the total decisions across the passages fell from 19 in v0.1.1 to 12 in v0.2.0. Skipping AI and importing an empty reply gave the same results. This small sample cannot predict the workload for your posts.
+Choose by meaning. In 辛い唐辛子, select からい. In 仕事が辛い, keep つらい. 人気 can mean ひとけ in 人気のない夜道 or にんき in 人気のある歌手. The editor asks about each occurrence when its dictionary lists several readings for a matching common noun or adjective. Check names and unmarked words too.
+
+In those four examples v0.3.0 asked four times, covering both initial errors. In a separate sample of 20 labeled readings, 12 were correct. The new checks flagged six of the eight errors, up from three, while decisions across the full sentences rose from 5 to 13. Three newly flagged targets were already correct. The editor still missed 最中 (もなか for the sweet) and 方 (かた for a person). In the earlier set of 31 targets, 27 were correct and all four errors were flagged, with 13 decisions instead of 12. Skipping AI and importing an empty reply gave identical counts. These small synthetic examples measure review effort and missed errors, without predicting accuracy on your blog.
+
+For reference, the 18 earlier passages (31 targets) required 19 decisions in v0.1.1 and 12 in v0.2.0.
+
+## Pause and reopen a review
+
+1. Keep the matching `furigana.html` and your original source. Pages can change between visits. Save any reading you are typing and apply any reply you want included. Choose **Save review file** on the review screen. There is no autosave.
+2. Keep `furigana-private-review.json` private. It contains the full, unencrypted reviewed source, including hidden material, accepted reply rows and your decisions. It excludes unsaved fields and any separate draft you typed after going back. Only the optional `furigana-L1-…-en.txt` or `-ja.txt` request is intended for chat. Paste only the finished article back into your blog.
+3. In the same version choose **Open review file** on the source screen. Confirm replacement only if you can discard the current draft and review. The editor checks the file locally and returns to the first pending item. In the same tab, **Resume previous review** still works without a file.
+4. An incompatible or damaged file leaves the current work in place. Try a previous copy with the matching editor. Use only your own files. The checksum detects accidental changes and cannot establish authorship.
+
+The review limit is 32 MB and 10,000 actions. A separate limit of 25 million work units accounts for repeated edits, proposal rows and text size. Long or complex reviews can reach it earlier. If saving fails, keep the tab open, preserve the original and finish the current review before closing. Use smaller sections next time. Source and AI reply limits remain 4 MB and 2 MB.
 
 ## Can I import a whole post from a public URL?
 

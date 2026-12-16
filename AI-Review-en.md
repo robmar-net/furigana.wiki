@@ -10,6 +10,8 @@ Select your language in [the editor](https://github.com/robmar-net/furigana/rele
 
 ![Request prompt and download controls above the expandable sharing preview and the reply field](https://raw.githubusercontent.com/wiki/robmar-net/furigana/images/local-ai-en.png)
 
+**Keep the review file private.** `furigana-private-review.json` contains the entire draft, including hidden material. Keep it for resuming your work. Check the request TXT before sharing.
+
 ## 2. Attach one file
 
 Choose **Download TXT** to save `furigana-L1-…-en.txt` and **Copy prompt** for the short instruction. Keep the editor tab open. Start a new conversation in your usual AI chat, attach that one TXT and paste the prompt. You decide when to send it. The editor makes no automatic submission.
@@ -26,7 +28,7 @@ If the reply is stale, incomplete or in the wrong format, keep your current choi
 
 Read each suggestion in context and choose **Accept**, **Keep current** or your own reading. The group action covers only the indicated number of eligible pending AI readings. Check proposed omissions, earlier decisions and warnings separately. Even an empty reply can leave decisions to make.
 
-Ambiguous place names are excluded from batch acceptance. A merged suggestion such as 日本橋駅 applies to the whole phrase. Choose **Decline and review separately** to restore the pending words.
+Ambiguous words and place names are excluded from batch acceptance. A merged suggestion such as 日本橋駅 applies to the whole phrase. Choose **Decline and review separately** to restore the pending words.
 
 Only **the article shown by View result** goes back to your blog. Choose **Copy HTML** or **Download result as TXT** (`furigana.txt`). Keep the request and reply private.
 

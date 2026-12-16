@@ -22,9 +22,15 @@ Save a separate copy of the latest draft. **Use the same tab to copy the source 
 
 Switching to the visual tab can rewrite tags. In Markdown or Hatena notation, check lines with links and special syntax as the tool may skip them. [Hatena’s editor tabs](https://help.hatenablog.com/entry/editor/textarea) · [Editing modes](https://help.hatenablog.com/entry/editing-mode)
 
+In **Markdown or Hatena notation**, the editor preserves a recognized Fotolife tag such as `[f:id:sample:20260101000000j:plain]` and checks ordinary text on either side. It leaves unsupported markup alone. Check the original line numbers shown for skipped lines. Some lines have no excerpt to avoid revealing protected text. Compare them with your source before publishing.
+
 ## 2. Check the readings
 
 Paste your source and choose **Add furigana**. Read the context for each item in the review queue. Choose **Keep current**, **Save reading** or **Omit here**. This is also where you can [ask an AI chat for suggestions](https://github.com/robmar-net/furigana/wiki/AI-Review-en). Once no decisions remain, choose **View result**.
+
+Choose by meaning. In 辛い唐辛子, select からい. In 仕事が辛い, keep つらい. 人気 can mean ひとけ in 人気のない夜道 or にんき in 人気のある歌手. The editor asks about each occurrence when its dictionary lists several readings for a matching common noun or adjective. Check names and unmarked words too.
+
+**Taking a break?** On the review screen choose **Save review file**. Reopen `furigana-private-review.json` with **Open review file** in the same editor version. It contains the full, unencrypted source. Keep it private. Only the optional request TXT is intended for a chat.
 
 ## 3. Replace the same passage
 
