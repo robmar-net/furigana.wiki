@@ -1,23 +1,31 @@
 # ふりがな · Furigana
 
-**[はてなブログに設置する（5 ステップ）](https://github.com/robmar-net/furigana/wiki/Hatena-ja)**　·　**[Set up Furigana on Hatena Blog](https://github.com/robmar-net/furigana/wiki/Hatena-en)**
+**[ふりがなをダウンロード · Download furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.0/furigana.html)**　v0.1.0 · 89 MB · [配布情報と SHA-256 · Release notes](https://github.com/robmar-net/furigana/releases/tag/v0.1.0)
 
 ## 日本語
 
-「駅へ行った」と「調査を行った」。同じ「行った」でも、読みは「いった」と「おこなった」です。ふりがなは、書き手が文脈に合う読みを確かめ、読み手が必要なときだけふりがなを表示できるようにするツールです。
+東京の日本橋は「にほんばし」、大阪の日本橋は「にっぽんばし」。同じ字でも、場所に合わせて読みを一つずつ直せます。
 
-手元の辞書で付けた読みを、普段の AI チャットで校正します。書き手が確認した結果を公開すると、記事の上に表示を切り替えるボタンが付きます。本文を書き換える必要はありません。もともと付けてあったルビは、ふりがなを非表示にしても残ります。
+ダウンロードした **furigana.html** をパソコンのブラウザーで開きます。本文を貼り付け、二つの辞書が提案する読みを確かめたら、結果をブログの編集画面に戻します。辞書はオフラインで動きます。インストールもサーバーも不要です。
 
-[校正画面を見てみる](https://github.com/robmar-net/furigana/blob/main/docs/guide-ja.md) · [ほかのサイトで使う](https://github.com/robmar-net/furigana/blob/main/docs/runbook-ja.md#port) · [プロジェクトの概要](https://github.com/robmar-net/furigana/blob/main/README.md)
+1. **[画面を見ながら日本橋の例を試す](https://github.com/robmar-net/furigana/wiki/Quick-Start-ja)**
+2. [はてなブログに貼り付ける・後から直す・外す](https://github.com/robmar-net/furigana/wiki/Hatena-local-ja)
+3. [必要なときだけ AI に相談する](https://github.com/robmar-net/furigana/wiki/AI-Review-ja)
+4. [ほかのブログやサイトで使う](https://github.com/robmar-net/furigana/wiki/Other-Websites-ja)
 
 ## English
 
-In 駅へ行った (“went to the station”), 行った is read *itta*. In 調査を行った (“conducted a survey”), it is read *okonatta*. Furigana helps authors check readings in context and lets readers turn pronunciation guides on when they need them.
+The same place name, 日本橋, is read *Nihonbashi* in Tokyo and *Nipponbashi* in Osaka. You can change one reading without changing the other.
 
-Local dictionaries suggest readings. Send one file to your usual AI chat for review, check its suggestions and publish the readings separately from the article. Readers get a button above the text. When they hide the added readings, any pronunciation guides you wrote by hand stay visible.
+Open **[furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.0/furigana.html)** in a desktop browser and select **English**. Paste your source, check the readings and copy the result back to your editor. Both dictionaries work offline. No installation or hosting is required.
 
-[See the editor in action](https://github.com/robmar-net/furigana/blob/main/docs/guide-en.md) · [Use another site](https://github.com/robmar-net/furigana/blob/main/docs/runbook-en.md#port) · [Project overview](https://github.com/robmar-net/furigana/blob/main/README.en.md)
+1. **[Try the two place names with screenshots](https://github.com/robmar-net/furigana/wiki/Quick-Start-en)**
+2. [Add, correct or remove readings on Hatena Blog](https://github.com/robmar-net/furigana/wiki/Hatena-local-en)
+3. [Ask an AI chat for a second opinion if needed](https://github.com/robmar-net/furigana/wiki/AI-Review-en)
+4. [Use another blog or website](https://github.com/robmar-net/furigana/wiki/Other-Websites-en)
 
 ---
 
-[使用したツールと辞書 · Credits](https://github.com/robmar-net/furigana/blob/main/docs/credits.md) · [MIT License](https://github.com/robmar-net/furigana/blob/main/LICENSE) · © 2026 robmar / Robert Maron
+すでに配信版をお使いの方へ · Already hosting reader files? **[従来の配信版 · Legacy](https://github.com/robmar-net/furigana/wiki/Legacy)**
+
+[使用したツールと辞書 · Credits](https://github.com/robmar-net/furigana/wiki/Credits) · [GitHub](https://github.com/robmar-net/furigana) · © 2026 robmar / Robert Maron

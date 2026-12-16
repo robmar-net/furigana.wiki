@@ -1,0 +1,38 @@
+[Home](https://github.com/robmar-net/furigana/wiki) · [日本語](https://github.com/robmar-net/furigana/wiki/Quick-Start-ja)
+
+# Give 日本橋 two different readings
+
+[Download furigana.html](https://github.com/robmar-net/furigana/releases/download/v0.1.0/furigana.html) (about 89 MB). If you start on the [release page](https://github.com/robmar-net/furigana/releases/tag/v0.1.0), choose **furigana.html** under **Assets**. This is the only file you need. Open it in your desktop browser and select **English**. You can finish this example offline and skip AI entirely.
+
+## 1. Paste a sample
+
+Copy the line below into **Article source**, select **HTML or plain text** and choose **Add furigana**.
+
+```text
+東京の日本橋。大阪の日本橋。
+```
+
+![Both place names in Article source, with Add furigana at the lower left of the card](https://raw.githubusercontent.com/wiki/robmar-net/furigana/images/local-start-en.png)
+
+## 2. Change only the Osaka reading
+
+Both occurrences start with にほんばし. Even when the dictionaries agree, a place name can depend on context.
+
+- The first 日本橋 is in Tokyo. Choose **Keep current** for にほんばし.
+- The second is in Osaka. Enter **にっぽんばし** in **Reading in hiragana** and choose **Save reading**.
+
+![The review queue has two items. The first 日本橋, in Tokyo, is selected.](https://raw.githubusercontent.com/wiki/robmar-net/furigana/images/local-review-en.png)
+
+![Narrow view with the new Osaka reading in the input. The preview keeps the old reading until you save.](https://raw.githubusercontent.com/wiki/robmar-net/furigana/images/local-mobile-en.png)
+
+You can also select a marked word in the preview. **Omit here** removes only that occurrence’s reading. For a missed word use **Add by selection**, select the entire word in its segment and enter the reading including any kana ending. An omitted word can become a candidate again on a later import.
+
+## 3. Check your result
+
+When no decisions remain, choose **View result**. Look for `<rt>にほんばし</rt>` after the Tokyo name and `<rt>にっぽんばし</rt>` after the Osaka name. Choose **Copy HTML** to take the result back to your editor. If the browser blocks copying, copy the selected output manually.
+
+![Article HTML with the two distinct readings, Download result as TXT and Copy HTML](https://raw.githubusercontent.com/wiki/robmar-net/furigana/images/local-result-en.png)
+
+**Save your work before closing the tab.** The session ends when the tab closes. **View original** lets you save `original.txt`. **Download result as TXT** saves your annotated source as `furigana.txt`. To preserve line endings from a UTF-8 file, use **Open file**, leave the source field untouched, edit readings on the review screen and download the result as TXT.
+
+Next, [try a Hatena draft](https://github.com/robmar-net/furigana/wiki/Hatena-local-en), [use another website](https://github.com/robmar-net/furigana/wiki/Other-Websites-en) or [ask an AI chat for a second opinion](https://github.com/robmar-net/furigana/wiki/AI-Review-en).

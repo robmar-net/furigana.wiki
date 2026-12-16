@@ -1,3 +1,5 @@
+> **[配信版（Legacy）](https://github.com/robmar-net/furigana/wiki/Legacy) の手順です。** ダウンロードした HTML を使う方は [単一ファイル版のはてなブログ手順](https://github.com/robmar-net/furigana/wiki/Hatena-local-ja) をご覧ください。
+
 [ホーム](https://github.com/robmar-net/furigana/wiki)　·　[English](https://github.com/robmar-net/furigana/wiki/Hatena-en)
 
 # はてなブログにふりがなを付ける
@@ -54,7 +56,7 @@ npm ci
 
 パソコンの管理画面で対象のブログを選び、**デザイン → カスタマイズ → フッタ** を開きます。左のスパナのアイコンを選ぶと、「サイドバー」のすぐ下に「フッタ」があります。現在の HTML のコピーを保存してから、手順 3 で表示されたタグを丸ごと貼り付けます。以前のふりがな用タグは差し替えます。`integrity`、`crossorigin`、`referrerpolicy` は残してください。配信先が同じでマップだけの変更ならタグの変更は不要です。ブラウザーがスクリプトの内容を検証します。索引には署名がありません。[はてなの設定画面で位置を確認する](https://cdn-ak.f.st-hatena.com/images/fotolife/h/hatenablog/20260629/20260629172233.png)
 
-画面右上の「保存する」で下書きを保存し、「プレビュー」でレイアウトを確認します。ほかの変更も一緒に公開されるので、内容を確かめてから「変更を公開する」を押します。[保存と公開の違い](https://help.hatenablog.com/entry/design-staging)
+[通常の設定](https://help.hatenablog.com/entry/blogparts)では「変更を保存する」で反映されます。[デザインの下書き機能](https://help.hatenablog.com/entry/design-staging)を利用できる場合は「保存する」→「プレビュー」でほかの変更も確認してから「変更を公開する」を押します。
 
 ## 5. 公開中の記事で試す
 

@@ -1,3 +1,5 @@
+> **This guide covers the [hosted edition (Legacy)](https://github.com/robmar-net/furigana/wiki/Legacy).** If you downloaded the HTML file, use [the single-file Hatena guide](https://github.com/robmar-net/furigana/wiki/Hatena-local-en).
+
 [Home](https://github.com/robmar-net/furigana/wiki) · [日本語](https://github.com/robmar-net/furigana/wiki/Hatena-ja)
 
 # Add furigana to a Hatena blog
@@ -54,7 +56,7 @@ Keep `workspace/` and `corrections/` private. If the files are on another domain
 
 On a computer select your blog and open **デザイン → カスタマイズ → フッタ**. Look for the wrench, then **フッタ** just below **サイドバー** in the left panel. Copy the existing footer HTML to a safe place. Paste the full tag printed in step 3. Replace any previous Furigana tag. Keep `integrity`, `crossorigin` and `referrerpolicy` intact. Only a reader update needs a new tag if the directory URL stays the same. The browser checks the script bytes. The index is unsigned. [See the controls in Hatena’s screenshot](https://cdn-ak.f.st-hatena.com/images/fotolife/h/hatenablog/20260629/20260629172233.png)
 
-At the top right, choose **保存する** to save a draft, then **プレビュー** to check the layout. Review all pending design changes before choosing **変更を公開する** to publish them. [Hatena’s publishing controls](https://help.hatenablog.com/entry/design-staging)
+In the [standard design editor](https://help.hatenablog.com/entry/blogparts), **変更を保存する** applies the changes. If your plan offers [design drafts](https://help.hatenablog.com/entry/design-staging), use **保存する → プレビュー** and review all pending changes before choosing **変更を公開する**.
 
 ## 5. Check the public article
 
