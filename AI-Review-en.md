@@ -26,6 +26,8 @@ If the reply is stale, incomplete or in the wrong format, keep your current choi
 
 Read each suggestion in context and choose **Accept**, **Keep current** or your own reading. The group action covers only the indicated number of eligible pending AI readings. Check proposed omissions, earlier decisions and warnings separately. Even an empty reply can leave decisions to make.
 
+Ambiguous place names are excluded from batch acceptance. A merged suggestion such as 日本橋駅 applies to the whole phrase. Choose **Decline and review separately** to restore the pending words.
+
 Only **the article shown by View result** goes back to your blog. Choose **Copy HTML** or **Download result as TXT** (`furigana.txt`). Keep the request and reply private.
 
 [Return to Hatena](https://github.com/robmar-net/furigana/wiki/Hatena-local-en) · [Use another website](https://github.com/robmar-net/furigana/wiki/Other-Websites-en)

@@ -19,11 +19,11 @@ Copy the line below into **Article source**, select **HTML or plain text** and c
 Both occurrences start with にほんばし. Even when the dictionaries agree, a place name can depend on context.
 
 - The first 日本橋 is in Tokyo. Choose **Keep current** for にほんばし.
-- The second is in Osaka. Enter **にっぽんばし** in **Reading in hiragana** and choose **Save reading**.
+- The second is in Osaka. Choose the **にっぽんばし** button. Only this occurrence changes. For a different reading, type it under **Reading in hiragana** and choose **Save reading**.
 
 ![The review queue has two items. The first 日本橋, in Tokyo, is selected.](https://raw.githubusercontent.com/wiki/robmar-net/furigana/images/local-review-en.png)
 
-![Narrow view with the new Osaka reading in the input. The preview keeps the old reading until you save.](https://raw.githubusercontent.com/wiki/robmar-net/furigana/images/local-mobile-en.png)
+![Narrow view showing both choices before selecting にっぽんばし for Osaka.](https://raw.githubusercontent.com/wiki/robmar-net/furigana/images/local-mobile-en.png)
 
 You can also select a marked word in the preview. **Omit here** removes only that occurrence’s reading. For a missed word use **Add by selection**, select the entire word in its segment and enter the reading including any kana ending. An omitted word can become a candidate again on a later import.
 
