@@ -24,6 +24,8 @@ Copy the line below into **Article source**, select **HTML or plain text** and c
 
 Both occurrences start with にほんばし. Even when the dictionaries agree, a place name can depend on context.
 
+**Using a keyboard?** From the review heading, press **Tab** and then **Enter** on **Skip to pending items**. Choose an occurrence in the queue. The preview frames the selected word. Tab through the choices or use **Shift+Tab** from the reading field to return to them. Screen reader descriptions include the context, readings and reason for checking.
+
 - The first 日本橋 is in Tokyo. Choose **Keep current** for にほんばし.
 - The second is in Osaka. Choose the **にっぽんばし** button. Only this occurrence changes. For a different reading, type it under **Reading in hiragana** and choose **Save reading**.
 
@@ -39,7 +41,7 @@ When no decisions remain, choose **View result**. Look for `<rt>にほんばし<
 
 ![Article HTML with the two distinct readings, Download result as TXT and Copy HTML](https://raw.githubusercontent.com/wiki/robmar-net/furigana/images/local-result-en.png)
 
-**Taking a break?** On the review screen choose **Save review file**. Reopen `furigana-private-review.json` with **Open review file** in the same editor version. It contains the full, unencrypted source. Keep it private. Only the optional request TXT is intended for a chat.
+**Taking a break?** On the review screen choose **Save review file**. Reopen `furigana-private-review.json` with **Open review file** in the same editor version. For a review saved in v0.3.0, use [the v0.3.0 editor](https://github.com/robmar-net/furigana/releases/tag/v0.3.0). The review file contains the full, unencrypted source. Keep it private. Only the optional request TXT is intended for a chat.
 
 **View original** lets you save `original.txt`. **Download result as TXT** saves your annotated source as `furigana.txt`. To preserve line endings from a UTF-8 file, use **Open file**, leave the source field untouched, edit readings on the review screen and download the result as TXT.
 
